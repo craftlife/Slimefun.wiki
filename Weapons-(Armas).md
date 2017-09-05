@@ -1,0 +1,1 @@
+A categoria de armas inclui vários itens que podem ser usados ​​em PVP ou PVE.
