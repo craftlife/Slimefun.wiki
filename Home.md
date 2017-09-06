@@ -1,4 +1,4 @@
-Esta é a página principal da wiki do Slimefun. Navegue para as várias categorias usando os hiperlinks abaixo.
+Esta é a página principal da wiki do Slimefun para o craftlife. Navegue para as várias categorias usando os hiperlinks abaixo.
 ## Categorias
 * [Weapons](https://github.com/craftlife/Slimefun/wiki/Weapons-(Armas)) (Armas)
 * Various Items (Items Variados)
