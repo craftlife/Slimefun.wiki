@@ -1,4 +1,4 @@
-### ### [Home](https://github.com/craftlife/Slimefun/wiki)
+### [Home](https://github.com/craftlife/Slimefun/wiki)
 
 ### Categorias
 
