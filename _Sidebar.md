@@ -2,7 +2,7 @@
 
 ### Categorias
 
-* Weapons
+* [Weapons](https://github.com/craftlife/Slimefun/wiki/Armas)
 * Various Items
 * Basic Machines
 * Tools
