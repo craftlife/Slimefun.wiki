@@ -1,5 +1,5 @@
 A categoria de armas inclui vários itens que podem ser usados ​​em PVP ou PVE.
-## Items
+## Itens
 * [Grandma's Walking Stick](https://github.com/craftlife/Slimefun/wiki/Bengalas) (Bengala da Vovó)
 * [Grandpa's Walking Stick](https://github.com/craftlife/Slimefun/wiki/Bengalas) (Bengala do Vovô)
 * [Sword of Beheading](https://github.com/craftlife/Slimefun/wiki/Espada-da-Decapita%C3%A7%C3%A3o) (Espada da Decapitação)
