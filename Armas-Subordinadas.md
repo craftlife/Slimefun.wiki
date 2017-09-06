@@ -1,0 +1,1 @@
+As armas subordinadas são bem auto-explicativas, você simplesmente não as perde na morte. As 2 armas que podem ser subordinadas são uma espada de diamante e um arco. Eles praticamente funcionam como armas normais - você também pode encantar eles usando a Auto Enchanter.
