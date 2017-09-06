@@ -1,0 +1,1 @@
+As bengalas são duas armas mortíferas que você herdou de seus avós. The Grandma's Walking Stick tem Knockback II sobre ele e o Grandpa's Walking Stick tem Knockback V, para atingir seus oponentes ainda mais!
