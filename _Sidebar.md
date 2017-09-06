@@ -9,12 +9,12 @@
 * Food
 * Armor
 * Resources
-* Ingots
-* Dusts
-* Valuables
-* Oil/Fuel
-* Radioactive Materials
-* Magical Gadgets
+ * Ingots
+ * Dusts
+ * Valuables
+ * Oil/Fuel
+ * Radioactive Materials
+ * Magical Gadgets
 * Talismans
 * Energy and Electricity
 * Cargo Management
