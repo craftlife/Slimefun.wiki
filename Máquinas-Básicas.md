@@ -1,6 +1,6 @@
 A categoria Máquinas básicas inclui várias máquinas que possuem funcionalidades bastante simples e não requerem qualquer fonte de energia.
 
-Items
+## Itens
 
 * Enhanced Crafting Table (Mesa Aprimorada de Criação)
 * Grind Stone (Moedor de Pedra)
