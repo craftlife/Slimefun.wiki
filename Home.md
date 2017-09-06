@@ -1,6 +1,6 @@
 Esta é a página principal da wiki do Slimefun. Navegue para as várias categorias usando os hiperlinks abaixo.
 ## Categorias
-* Weapons (Armas)
+* [Weapons](https://github.com/craftlife/Slimefun/wiki/Weapons-(Armas)) (Armas)
 * Various Items (Items Variados)
 * Basic Machines (Máquinas básicas
 * Tools (Ferramentas)
