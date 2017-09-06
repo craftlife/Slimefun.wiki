@@ -1,6 +1,6 @@
-The Tools category includes various Tools making your Minecraft Life easier.
+A categoria Ferramentas inclui várias ferramentas que facilitam a sua vida no Minecraft.
 
-## Items
+## Itens
 
 * Gold Pan (Panela de Ouro)
 * Grappling Hook (Gancho de Agarrar)
