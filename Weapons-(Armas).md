@@ -8,4 +8,4 @@ A categoria de armas inclui vários itens que podem ser usados ​​em PVP ou P
 * [Soulbound Sword](https://github.com/craftlife/Slimefun/wiki/Armas-Subordinadas) (Espada Subordinada)
 * [Soulbound Bow](https://github.com/craftlife/Slimefun/wiki/Armas-Subordinadas) (Arco Subordinado)
 * [Icy Bow](https://github.com/craftlife/Slimefun/wiki/Arcos-Especiais) (Arco Gelado)
-* [Explosive] Bow(https://github.com/craftlife/Slimefun/wiki/Arcos-Especiais) (Arco Explosivo)
+* [Explosive Bow](https://github.com/craftlife/Slimefun/wiki/Arcos-Especiais) (Arco Explosivo)
