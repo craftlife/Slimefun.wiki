@@ -1,0 +1,1 @@
+A Espada da Decapitação (Espada de Ferro) tem a chance de decapitar Mobs, o que significa que você pode pegar suas cabeças matando-os. Matar um esqueleto wither com esta espada ira lhe dar uma chance maior de obter um crânio do esqueleto Wither do que uma espada normal com Looting III. Encantamentos podem ser aplicados a ela pela Auto Enchanter.
