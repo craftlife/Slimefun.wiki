@@ -1,0 +1,1 @@
+Esta espada única (dourada) está encantada com a Afiada II, Inquebrável IV, Aspecto Flamejante II e Life Steal I, toda vez que você ataca algum mob, você tem 45% de chance de recuperar 2 Corações de sua saúde.
