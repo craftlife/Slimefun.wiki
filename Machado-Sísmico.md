@@ -1,0 +1,1 @@
+"Um terremoto portátil ..." Cria uma onda de blocos, este poderoso machado de ferro empurra qualquer entidade para longe dela em uma área de 10x1. O(s) alvo(s) obtêm um empurrão de 4 blocos até a direção em que o jogador que está usando ele olha. Você pode usar este item clicando com o botão direito do mouse, porém pode perder alguma durabilidade bastante rapidamente.
