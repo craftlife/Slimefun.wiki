@@ -2,10 +2,10 @@ A categoria Máquinas básicas inclui várias máquinas que possuem funcionalida
 
 ## Itens
 
-* Enhanced Crafting Table (Mesa Aprimorada de Criação)
-* Grind Stone (Moedor de Pedra)
-* Armor Forge (Forja de Armadura
-* Ore Crusher (Moedor de Minério)
+* [Enhanced Crafting Table](https://github.com/craftlife/Slimefun/wiki/Mesa-Aprimorada-de-Cria%C3%A7%C3%A3o) (Mesa Aprimorada de Criação)
+* [Grind Stone](https://github.com/craftlife/Slimefun/wiki/Moedor-de-Pedra) (Moedor de Pedra)
+* [Armor Forge](https://github.com/craftlife/Slimefun/wiki/Forja-de-Armadura) (Forja de Armadura
+* [Ore Crusher](https://github.com/craftlife/Slimefun/wiki/Moedor-de-Min%C3%A9rio) (Moedor de Minério)
 * Compressor (Compressor)
 * Smeltery (Oficina de Fundição)
 * Pressure Chamber (Câmara de Pressão)
