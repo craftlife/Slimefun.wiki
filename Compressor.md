@@ -3,7 +3,7 @@ Como Funciona:Se monta como na imagem abaixo, para usar coloque o item  dentro d
 
 Exemplo do Compressor abaixo:
 
-![Exemplo do compressor](https://image.prntscr.com/image/Ii0f5uFWQFSYVkL3Lfs2Eg.png)
+![Exemplo do compressor](https://camo.githubusercontent.com/bbec69eb05213cd55a414cdb025498804cb19d67/68747470733a2f2f692e6779617a6f2e636f6d2f31313263623038353233653030373261353730656462666436333866303137392e706e67)
 
 Receita dos itens fabricados nesta maquina:
 
