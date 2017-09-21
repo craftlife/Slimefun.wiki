@@ -11,7 +11,7 @@ A categoria Máquinas básicas inclui várias máquinas que possuem funcionalida
 * [Pressure Chamber](https://github.com/craftlife/Slimefun/wiki/Câmara-de-Pressão) (Câmara de Pressão)
 * [Magic Workbench](https://github.com/craftlife/Slimefun/wiki/Mesa-de-Trabalho-Magica) (Mesa de Trabalho Magica)
 * [Ore Washer](https://github.com/craftlife/Slimefun/wiki/Lavadora-de-Min%C3%A9rio-(Ore-Washer)) (Lavadora de Minério)
-* Saw Mill (Moinho de Serra)
+* [Saw Mill](https://github.com/craftlife/Slimefun/wiki/Moinho-de-Serra-(Saw-Mill)) (Moinho de Serra)
 * Digital Miner (Mineradora Digital)
 * Advanced Digital Miner (Mineradora Digital Avançado)
 * Automated Panning Machine (Máquina de Panificação Automatizada)
