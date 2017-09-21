@@ -5,7 +5,7 @@
 * [Weapons](https://github.com/craftlife/Slimefun/wiki/Armas)
 * Various Items
 * [Basic Machines](https://github.com/craftlife/Slimefun/wiki/M%C3%A1quinas-B%C3%A1sicas)
-* Tools
+* [Tools](https://github.com/craftlife/Slimefun/wiki/Ferramentas)
 * Food
 * Armor
 * Resources
