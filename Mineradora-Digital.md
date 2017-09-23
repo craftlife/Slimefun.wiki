@@ -1,6 +1,6 @@
 Mineradora digital 
 
-A mineração da Mineração Digital (Digital Miner) é uma 9x9, e ela vai mina até a Bed Rock (ultima camada Y=1). A única coisa que pode minerar são os minérios de normais(ores).Para ativá-lo, você precisa clicar com o botão direito sobre o ejetor. Se algum minério for encontrado naquela área de 9x9, você verá as partículas de ruptura do minério correspondente, e após 5 segundos, o minério quebrado aparecerá dentro do baú acima dele.
+A mineração da Mineração Digital (Digital Miner) é uma 9x9, e ela vai minerar até a Bed Rock (ultima camada Y=1). A única coisa que pode minerar são os minérios de normais(ores).Para ativá-lo, você precisa clicar com o botão direito sobre o ejetor. Se algum minério for encontrado naquela área de 9x9, você verá as partículas de ruptura do minério correspondente, e após 5 segundos, o minério quebrado aparecerá dentro do baú acima dele.
 
 Uma imagem dessa maquina pode ser encontrada aqui:
 
