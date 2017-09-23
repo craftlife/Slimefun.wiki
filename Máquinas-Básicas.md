@@ -13,7 +13,7 @@ A categoria Máquinas básicas inclui várias máquinas que possuem funcionalida
 * [Ore Washer](https://github.com/craftlife/Slimefun/wiki/Lavadora-de-Min%C3%A9rio) (Lavadora de Minério)
 * [Saw Mill](https://github.com/craftlife/Slimefun/wiki/Moinho-de-Serra) (Moinho de Serra)
 * [Digital Miner](https://github.com/craftlife/Slimefun/wiki/Mineradora-Digital) (Mineradora Digital)
-* Advanced Digital Miner (Mineradora Digital Avançado)
+* [Advanced Digital Miner](https://github.com/craftlife/Slimefun/wiki/Minerador-Digital-Avan%C3%A7ado) (Mineradora Digital Avançado)
 * Automated Panning Machine (Máquina de Panificação Automatizada)
 * Juicer (Espremedor)
 * Composter (Composter)
