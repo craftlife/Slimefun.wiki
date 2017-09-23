@@ -6,5 +6,5 @@ Uma imagem dessa maquina pode ser encontrada aqui:
 
 ![](https://camo.githubusercontent.com/460cfb91b03c5d5cdf2e304a02f468c157d11d1c/68747470733a2f2f692e6779617a6f2e636f6d2f39646137383666333930336232653166336538383330613461353361306561622e706e67)
  
-Também ha uma mineradora semelhante (Advanced Digital Miner) que atua em uma área maior (13x13) mais informações aqui abaixo:
+Também há uma mineradora semelhante (Advanced Digital Miner) que atua em uma área maior (13x13) mais informações aqui abaixo:
 [Advanced Digital Miner](https://github.com/craftlife/Slimefun/wiki/Minerador-Digital-Avan%C3%A7ado) (Mineradora Digital Avançado)
