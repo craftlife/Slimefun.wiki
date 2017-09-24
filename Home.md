@@ -9,7 +9,7 @@ Esta é a página principal da wiki do Slimefun para o craftlife. Navegue para a
 * Resources (Recursos)
 * Magical Gadgets (Instrumentos Mágicos)
 * Talismans (Talismã)
-* Energy and Electricity (Energia e Eletricidade)
+* [Energy and Electricity](https://github.com/craftlife/Slimefun/wiki/Energia-e-Eletricidade) (Energia e Eletricidade)
 * Cargo Management (Condutores de carga)
 * Criando Componentes
 
